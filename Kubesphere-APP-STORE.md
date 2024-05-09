@@ -131,6 +131,7 @@ Jenkins and GitLab integration automates and streamlines software development pr
 ---
 
 **FPGA Operator**
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/fpga-op.png)
 
 FPGA Operator manages FPGA (Field-Programmable Gate Array) resources in Kubernetes, providing the following functionalities:
 
