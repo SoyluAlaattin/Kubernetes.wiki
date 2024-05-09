@@ -25,9 +25,9 @@ Tomcat is an open-source web server and servlet container used to develop and ho
 Tomcat is widely used among Java developers and is often integrated with other web servers like Apache HTTP Server.
 
 ---
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/Etcd_logo.png)
 
 ***Etcd***
-![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/Etcd_logo.png)
 
 etcd is a distributed key-value store designed for distributed systems. It stores data as key-value pairs, providing easy access and retrieval.
 
