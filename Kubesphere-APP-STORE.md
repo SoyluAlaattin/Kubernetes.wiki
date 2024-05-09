@@ -25,7 +25,8 @@ Tomcat is widely used among Java developers and is often integrated with other w
 
 ---
 
-*etcd*
+***etcd***
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/Etcd_logo.png)
 
 etcd is a distributed key-value store designed for distributed systems. It stores data as key-value pairs, providing easy access and retrieval.
 
