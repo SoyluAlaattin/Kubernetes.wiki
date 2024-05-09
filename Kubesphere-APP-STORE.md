@@ -72,6 +72,7 @@ NGINX is widely used for high-traffic websites, microservices architectures, and
 ---
 
 *vSphere CSI (Container Storage Interface)*
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/CSI.png)
 
 vSphere CSI allows container orchestration systems like Kubernetes to access storage resources in VMware vSphere infrastructure.
 
