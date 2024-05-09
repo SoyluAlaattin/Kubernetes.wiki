@@ -49,7 +49,7 @@ etcd is a crucial component in modern distributed systems and is extensively use
 ---
 
 ***NGINX***
-![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/nginx.png)
+https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/Nginx.png
 
 NGINX is a high-performance web server and reverse proxy that supports HTTP, HTTPS, SMTP, POP3, and IMAP protocols.
 
