@@ -25,7 +25,7 @@ Tomcat is widely used among Java developers and is often integrated with other w
 
 ---
 
-***etcd***
+***Etcd***
 ![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/Etcd_logo.png)
 
 etcd is a distributed key-value store designed for distributed systems. It stores data as key-value pairs, providing easy access and retrieval.
@@ -48,7 +48,8 @@ etcd is a crucial component in modern distributed systems and is extensively use
 
 ---
 
-*NGINX*
+***NGINX***
+https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/nginx.png
 
 NGINX is a high-performance web server and reverse proxy that supports HTTP, HTTPS, SMTP, POP3, and IMAP protocols.
 
