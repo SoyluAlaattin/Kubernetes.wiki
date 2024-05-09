@@ -71,7 +71,7 @@ NGINX is widely used for high-traffic websites, microservices architectures, and
 
 ---
 
-*vSphere CSI (Container Storage Interface)*
+***vSphere CSI (Container Storage Interface)***
 ![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/cs%C4%B1.png)
 
 vSphere CSI allows container orchestration systems like Kubernetes to access storage resources in VMware vSphere infrastructure.
@@ -92,7 +92,7 @@ vSphere CSI is a robust solution for integrating container-based applications wi
 
 ---
 
-*Flow Aggregator*
+***Flow Aggregator***
 ![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/flow.jpeg)
 
 Flow Aggregator is a software or device used for network traffic analysis and reporting. It has the following key functionalities:
@@ -111,7 +111,8 @@ Flow Aggregator is used in large networks, data centers, and cloud environments 
 
 ---
 
-*Jenkins and GitLab Integration (JH-GitLab)*
+***Jenkins and GitLab Integration (JH-GitLab)***
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/jh-gitlab.jpeg)
 
 Jenkins and GitLab integration combines continuous integration and deployment with Git-based code hosting and collaboration. Key functions include:
 
