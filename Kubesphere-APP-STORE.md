@@ -93,6 +93,7 @@ vSphere CSI is a robust solution for integrating container-based applications wi
 ---
 
 *Flow Aggregator*
+![](https://github.com/SoyluAlaattin/Kubernetes/blob/main/wiki-images/flow.jpeg)
 
 Flow Aggregator is a software or device used for network traffic analysis and reporting. It has the following key functionalities:
 
